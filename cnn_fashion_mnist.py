@@ -15,7 +15,10 @@ import numpy as np
 import struct, gzip, os, urllib.request
 import pandas as pd
 import matplotlib.pyplot as plt
-
+import time
+import warnings
+warnings.filterwarnings('ignore')
+import seaborn as sns
 # ─────────────────────────────────────────────────────────────
 # DATASET — Fashion MNIST
 # ─────────────────────────────────────────────────────────────
