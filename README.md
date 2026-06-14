@@ -1,3 +1,5 @@
+
+## we have created from scratch "Convolutional Neural Networks"
 # CNN from Scratch — Fashion MNIST
 
 **Course:** Deep Learning Theory and Practice (DLTP)  
@@ -149,9 +151,11 @@ UE24CS645BC2_PES1PG25CS025_Fashion_MNIST_CNN/
 
 ## Author
 
-**Name:** Dereddy Maheswara Reddy 
+**Name:** Dereddy MaheswaraReddy 
 **USN:** PES1PG25CS022  
 **Email:** dereddymaheswarareddy@gmail.com
 **Submitted to:** paragjainpes@gmail.com  
 **Subject:** DLTP_Assignment_1
 ## we have changed some more in it like imported pandas and matplotlib.pyplot
+
+##this is particularly i can say that we made a changes 
