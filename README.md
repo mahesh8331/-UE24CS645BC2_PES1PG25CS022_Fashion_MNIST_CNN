@@ -154,3 +154,4 @@ UE24CS645BC2_PES1PG25CS025_Fashion_MNIST_CNN/
 **Email:** dereddymaheswarareddy@gmail.com
 **Submitted to:** paragjainpes@gmail.com  
 **Subject:** DLTP_Assignment_1
+## we have changed some more in it like imported pandas and matplotlib.pyplot
